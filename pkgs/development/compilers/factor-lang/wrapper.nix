@@ -109,7 +109,7 @@ stdenv.mkDerivation (finalAttrs: {
         cd ${vocabTree}
         for f in "lib/factor/"* ; do
             rm -r "$out/$f"
-            ln -s "${vocabTree}/$f" "$out/$f"
+            cp -rL "${vocabTree}/$f" "$out/$f"
         done
     )
 
